@@ -8,5 +8,3 @@ Este proyecto muestra cómo trabajar con el **DOM** en JavaScript, accediendo y 
 - **Selección de elementos**: Uso de `getElementById`, `getElementsByTagName`, `getElementsByClassName` y `querySelectorAll`.  
 - **Formularios**: Obtención y visualización de valores ingresados.  
 - **Eventos**: Botones para cambiar texto, imágenes y colores dinámicamente.  
-
----
