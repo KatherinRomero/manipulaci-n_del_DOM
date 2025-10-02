@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM</title>
+</head>
+<body>
+  <h1 id="titulo">Página 1</h1>
+  <p id="parrafo">Info de Kathe</p>
+  <p>Párrafo 2</p>
+  <p>Párrafo 3</p>
+  <p class="parrafos">Párrafo con clase</p>
+  <h2 class="titulos">Cosas importantes</h2>
+
+  <script src="script.js"></script>
+
+  <!-- Formulario 1 -->
+  <h3>Formulario 1</h3>
+  <form name="formulario">
+    <label for="nombre">Nombre:</label>
+    <input type="text" name="nombre" id="nombre" placeholder="Escribe tu nombre" required>
+    <br>
+
+    <label for="apellido">Apellido:</label>
+    <input type="text" name="apellido" id="apellido" placeholder="Escribe tu apellido" required>
+    <br>
+
+    <label for="email">Email:</label>
+    <input type="email" name="email" id="email" placeholder="ejemplo@correo.com" required>
+    <br>
+
+    <label for="contraseña">Contraseña:</label>
+    <input type="password" name="contraseña" id="contraseña" placeholder="Contraseña">
+  </form>
+  <button onclick="mostrarValores()">Mostrar</button>
+
+  <div id="valores"></div>
+
+  <!-- Formulario 2 -->
+  <h3>Formulario 2</h3>
+  <form name="formulario2">
+    <label for="nombre2">Nombre:</label>
+    <input type="text" name="nombre2" id="nombre2" placeholder="Escribe tu nombre" required>
+    <br>
+
+    <label for="apellido2">Apellido:</label>
+    <input type="text" name="apellido2" id="apellido2" placeholder="Escribe tu apellido" required>
+    <br>
+
+    <label for="email2">Email:</label>
+    <input type="email" name="email2" id="email2" placeholder="ejemplo@correo.com" required>
+    <br>
+
+    <label for="contraseña2">Contraseña:</label>
+    <input type="password" name="contraseña2" id="contraseña2" placeholder="Contraseña">
+  </form>
+  <button onclick="mostrarValores2()">Mostrar</button>
+
+  <div id="valores2"></div>
+
+  <h1 id="cambio">Cambio del DOM con botones</h1>
+  <button onclick="mostrar()">Mostrar</button>
+  <br>
+
+  <img id="imagen" src="imagenes/imagen1.jpg" />
+  <br>
+  <button onclick="cambiarImagen()">Cambiar imagen</button>
+  <br>
+  <button onclick="color()">Cambiar color</button>
+</body>
+</html>
